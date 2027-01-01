@@ -1,4 +1,4 @@
-# Bekle ve Gör
+# Tokiru
 
 60 adımlık sakin bir bekleme oyunu. Oyna: https://samildgan-beep.github.io/bekle-ve-gor/
 
